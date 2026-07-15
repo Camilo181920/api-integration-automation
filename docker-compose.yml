@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    container_name: api-integration-automation
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
