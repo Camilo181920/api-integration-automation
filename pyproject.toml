@@ -1,0 +1,27 @@
+[project]
+name = "api-integration-automation"
+version = "1.0.0"
+description = "Professional Python API integration automation tool."
+requires-python = ">=3.12"
+
+
+[tool.pytest.ini_options]
+pythonpath = [
+    "."
+]
+
+testpaths = [
+    "tests"
+]
+
+
+[tool.black]
+line-length = 88
+target-version = [
+    "py312"
+]
+
+
+[tool.isort]
+profile = "black"
+line_length = 88
